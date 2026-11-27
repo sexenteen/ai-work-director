@@ -21,6 +21,14 @@ A six-field task brief — **goal, hard constraints, evidence, knowledge gaps, a
 
 Small tasks remain small: the skill should not require a full report for minor fixes.
 
+## Visual decision support
+
+For consequential choices, v0.2 can show a compact comparison of options, a diagram of dependencies and approval points, or a table linking acceptance criteria to results. Tell the skill you prefer visuals to see the view before the detailed explanation.
+
+> `$ai-work-director` Lead with a visual. Compare the options on the same criteria, show the missing evidence, and tell me what would change your recommendation.
+
+[Visual decision guide](.agents/skills/ai-work-director/references/visual-reasoning.md)
+
 ## Installation in Codex
 
 The repo already contains `.agents/skills/ai-work-director/SKILL.md` and supporting files. Open Codex at the repo root, or copy `ai-work-director/` from inside `.agents/skills/` into `$HOME/.agents/skills/`. Invoke `$ai-work-director` or inspect `/skills` (commands may depend on client version).
@@ -37,4 +45,4 @@ Other Agent Skills-compatible clients can use the same skill folder with their o
 
 This skill is not a guarantee of model performance, correctness, or compatibility across all clients. An AI consensus is not empirical validation. Always protect sensitive data and respect project authorization boundaries.
 
-**Status:** v0.1 draft; needs practical behavioral testing in target clients. **License:** MIT.
+Version v0.2 includes visual decision support. See the [manual scenarios](tests/scenarios.md) for behavioral checks. Licensed under MIT.

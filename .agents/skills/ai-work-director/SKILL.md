@@ -1,7 +1,9 @@
 ---
 name: ai-work-director
-description: Guide developers who must direct AI through complex, unfamiliar, or externally constrained engineering/research tasks. Use for explanation-first plans, evidence-based experiments, implementation oversight, acceptance criteria, multi-agent handoffs, and continue/adjust/escalate decisions. Avoid lengthy ceremony for trivial tasks.
+description: Guide developers who must direct AI through complex, unfamiliar, or externally constrained engineering/research tasks. Use for explanation-first plans, visual decision support, evidence-based experiments, implementation oversight, acceptance criteria, multi-agent handoffs, and continue/adjust/escalate decisions. Avoid lengthy ceremony for trivial tasks.
 license: MIT
+metadata:
+  version: "0.2"
 ---
 
 # AI Work Director
@@ -26,6 +28,8 @@ Ask only blocking questions when needed. Otherwise proceed with stated assumptio
 - **Quick:** simple, reversible, low-risk changes: briefly state intent, make the change, verify, summarize. Avoid four large reports.
 - **Standard:** multi-step engineering work: use the four-phase workflow below with concise checkpoints.
 - **Research/high-stakes:** unknown methods, experimental evaluation, costly/irreversible changes, sensitive data, or conflicting evidence: use explicit hypothesis, baseline, decision record, and acceptance criteria. Confirm authorization before destructive or external actions.
+
+When the user asks for a visual or a visual would make a consequential choice or its evidence easier to inspect, read [Visual decision support](references/visual-reasoning.md). For users who prefer visuals, lead with a compact view at substantive decision and acceptance points. Keep routine tasks brief.
 
 ## 3. Four-phase collaboration loop
 

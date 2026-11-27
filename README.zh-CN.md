@@ -32,6 +32,14 @@ AI 分四阶段负责：
 
 简单任务走轻量路径，不为一个错别字生成十页报告。
 
+## 用图辅助判断
+
+v0.2 在关键选择和验收时可用同一标准对照方案、画出依赖与批准关口，或把验收条件逐项对应到实测证据。告诉 Skill 你偏好用图，它会把简明视图放在详细解释前面。
+
+> `$ai-work-director` 我更容易看图判断。先把方案按同一标准放在一起，标出还缺哪些证据，并告诉我什么结果会改变你的建议。
+
+[视觉决策指南](.agents/skills/ai-work-director/references/visual-reasoning.md)
+
 ## Codex 安装
 
 在当前项目根目录保留 `.agents/skills/ai-work-director/`，或将这个目录复制到 `$HOME/.agents/skills/ai-work-director/` 供多个项目使用。然后在 Codex 中尝试输入 `$ai-work-director` 或查看 `/skills`。如未出现，重启 Codex 并核实版本与技能发现设置。
@@ -45,7 +53,7 @@ AI 分四阶段负责：
 - [可选模板](.agents/skills/ai-work-director/assets/) — 任务卡、实验约定、决策日志、交接单。
 - `prompts/quick-start.md` — 日常任务快捷提示词。
 - `prompts/create-or-improve-skill.md` — 交给 Codex/其他 AI 构建或迭代此 Skill 的完整提示词。
-- `tests/scenarios.md` — 8 个手动验收场景（非自动验证）。
+- `tests/scenarios.md` — 手动验收场景，覆盖视觉决策和轻量任务。
 
 ## 范围与隐私
 
@@ -53,6 +61,6 @@ AI 分四阶段负责：
 
 ## 当前成熟度
 
-v0.1 初稿：已按开放规范编写目录和元数据，仍需在实际 Codex、其他 AI 客户端以及真实项目中做行为验收。各客户端并不保证完全相同的触发与执行效果。
+v0.2 增加视觉决策支持。可用手动场景在目标客户端检验它如何展示方案、证据和验收结论。
 
 许可：MIT，见 `LICENSE`。
